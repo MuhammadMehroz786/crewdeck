@@ -1,0 +1,50 @@
+[38;5;231m⏺[39m A new session, demo-builder, is waiting on a folder trust prompt for /Users/you/sc-worktrees/sc-demo-repo-demo-builder. I didn't hire it, so the prompt is yours to answer on the page. It has no
+  conversation yet, so I'll name it once it has some work. The watcher is running again.
+
+[38;5;246m✻[39m [38;5;246mBaked for 16s · done 10:30 PM[39m
+
+[38;5;114m⏺[39m Background command "Watch sessions for changes" completed (exit code 0)
+
+  [38;5;246mRead [1m1[0m[38;5;246m file, ran [1m4[0m[38;5;246m shell commands [39m
+
+[38;5;231m⏺[39m demo-builder got past the trust prompt and did its task. It added "Free UK delivery on orders over 100 pounds." to the end of the README in its worktree and didn't commit. I named the chat "README
+  delivery line". It's idle now, and the watcher is running again.
+
+[38;5;246m✻[39m [38;5;246mCrunched for 17s · done 10:30 PM[39m
+
+[38;5;114m⏺[39m Background command "Watch sessions for changes" completed (exit code 0)
+
+  [38;5;246mRead [1m1[0m[38;5;246m file, ran [1m2[0m[38;5;246m shell commands [39m
+
+[38;5;231m⏺[39m demo-builder made the change from the review comment, so the README line now reads "Free UK delivery on orders over £100." It still hasn't committed anything. It's idle, and the watcher is running
+  again.
+
+[38;5;246m✻[39m [38;5;246mCogitated for 17s · done 10:31 PM[39m
+
+[38;5;114m⏺[39m Background command "Watch sessions for changes" completed (exit code 0)
+
+  [38;5;246mRead [1m1[0m[38;5;246m file, ran [1m1[0m[38;5;246m shell command [39m
+
+[38;5;231m⏺[39m demo-builder has closed, so billing is the only session left and the watcher is running again.
+
+[38;5;246m✻[39m [38;5;246mSautéed for 10s · done 10:31 PM[39m
+
+[38;5;211m⏺[39m Background command "Watch sessions for changes" failed with exit code 143
+
+  [38;5;246mRead [1m1[0m[38;5;246m file, ran [1m1[0m[38;5;246m shell command [39m
+
+[38;5;231m⏺[39m The watcher was killed from outside with no output (exit 143), not by anything a session did. I've restarted it once. If it keeps getting killed, something else is probably starting a second watch
+  and pushing mine out, and I'll stop restarting it.
+
+[38;5;246m✻[39m [38;5;246mChurned for 14s · done 10:40 PM · 1 shell still running[39m
+[38;5;153m▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
+[39m  [1m[38;5;153mBackground work is running[0m
+  [38;5;246mThe following will stop when you exit:[39m
+
+  [1mshell[0m[38;5;246m · Restart watching sessions[39m
+
+  [38;5;153m❯[39m [38;5;246m1. [38;5;153mExit and stop tasks[39m
+    [38;5;246m2. [39mMove to background and exit
+    [38;5;246m3. [39mStay
+
+  [3m[38;5;246mEnter to confirm · Esc to cancel[0m
