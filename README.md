@@ -8,9 +8,13 @@ hires helpers, picks each one's model, reviews their work and reports back to yo
 
 It runs on your Mac, against your real interactive sessions. Nothing leaves your machine.
 
-![The Team view: you give the head one task, it hires agents and reports back](docs/screenshots/team.png)
+![Demo: an agent asks for permission, you open its chat, click Yes, and it finishes the job](docs/screenshots/demo.gif)
 
-<sub>Screenshots use sample data.</sub>
+<sub>Scripted demo of the real interface. The GIF and screenshots use sample data.</sub>
+
+**Give the head one task and follow the whole team**
+
+![The Team view: you give the head one task, it hires agents and reports back](docs/screenshots/team.png)
 
 **Answer permission prompts without hunting for the right terminal**
 
