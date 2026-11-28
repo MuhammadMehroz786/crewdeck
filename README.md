@@ -8,16 +8,21 @@ hires helpers, picks each one's model, reviews their work and reports back to yo
 
 It runs on your Mac, against your real interactive sessions. Nothing leaves your machine.
 
-```
-Chats            │ Head                                │ Head
-─────────────────┼─────────────────────────────────────┤ Leader · Idle
-Team        11:31│  Three agents finished. Checkout     │
-Head      ● 11:31│  bug needs your OK to run its        │ Cost at API rates  $2.61
-Checkout bug ● … │  migration. Everything else is quiet.│ Context used        12%
-Landing copy     │                                      │ Model     [Opus ▾]
-                 │          Ship the fix, then tidy up ▶│
-4 in Terminal    │                                      │ Interrupt   Close
-```
+![The Team view: you give the head one task, it hires agents and reports back](docs/screenshots/team.png)
+
+<sub>Screenshots use sample data.</sub>
+
+**Answer permission prompts without hunting for the right terminal**
+
+![A permission prompt in the app, with the broad option flagged](docs/screenshots/permission.png)
+
+**Review each agent's changes, then commit or open a draft pull request**
+
+![Diff view of an agent's changes](docs/screenshots/changes.png)
+
+**Follow the work on a task board**
+
+![Task board with To do, Doing, Review and Done lanes](docs/screenshots/board.png)
 
 ## What it does
 
