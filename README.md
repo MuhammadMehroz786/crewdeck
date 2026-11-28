@@ -6,7 +6,8 @@ You already have five Claude Code sessions open in five terminals. Crewdeck give
 you chat with every session, answer their permission prompts, and hand the whole crew to a **head agent** that
 hires helpers, picks each one's model, reviews their work and reports back to you in plain words.
 
-It runs on your Mac, against your real interactive sessions. Nothing leaves your machine.
+The Crewdeck app runs locally on your Mac, against your real interactive sessions. Your Claude Code sessions still
+connect to Anthropic as usual.
 
 ![Demo: an agent asks for permission, you open its chat, click Yes, and it finishes the job](docs/screenshots/demo.gif)
 
